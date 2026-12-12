@@ -251,9 +251,4 @@ Open `Smartphone_Web_Scraping_Project.ipynb` and execute all cells sequentially.
 
 **Note:** Flipkart may change its website structure, which can affect scraping. The saved raw CSV can be used to continue the data cleaning and EDA process if scraping is unsuccessful.
 
-## 👩‍💻 Author
 
-**C. Divya Sri**
-
-- **GitHub:** https://github.com/divyasri27k
-- **LinkedIn:** https://www.linkedin.com/in/divya-sri27/
